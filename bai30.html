@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ẩm thực Thành phố Hồ Chí Minh</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ee;
+    color: #333;
+}
+
+header {
+    background: #b83227;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #f4a261;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.banner {
+    text-align: center;
+    padding: 45px 20px;
+    background: #ffe0b2;
+}
+
+.banner h2 {
+    color: #b83227;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.container {
+    padding: 35px 8%;
+}
+
+.container h2 {
+    text-align: center;
+    color: #b83227;
+    margin-bottom: 25px;
+}
+
+.food-list {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.food {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #ccc;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.food:hover {
+    transform: translateY(-7px);
+}
+
+.food img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.food h3 {
+    color: #b83227;
+    margin: 15px;
+}
+
+.food p {
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #b83227;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e76f51;
+}
+
+footer {
+    background: #b83227;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍜 ẨM THỰC TP. HỒ CHÍ MINH</h1>
+    <p>Khám phá hương vị đặc sắc của Sài Gòn</p>
+</header>
+
+<nav>
+    <a href="#home">Trang chủ</a>
+    <a href="#food">Món ngon</a>
+    <a href="#about">Giới thiệu</a>
+</nav>
+
+<section class="banner" id="home">
+    <h2>Chào mừng đến với ẩm thực Sài Gòn!</h2>
+    <p>
+        TP.HCM không chỉ nổi tiếng với sự năng động
+        mà còn hấp dẫn bởi nền ẩm thực phong phú,
+        đa dạng và đầy màu sắc.
+    </p>
+</section>
+
+<section class="container" id="food">
+    <h2>🌟 Những món ăn nổi tiếng</h2>
+
+    <div class="food-list">
+
+        <div class="food">
+            <img src="comsuong.jpg"
+            alt="Cơm tấm">
+            <h3>Cơm tấm Sài Gòn</h3>
+            <p>Món ăn quen thuộc với sườn nướng,
+            bì, chả và nước mắm chua ngọt.</p>
+            <button onclick="showInfo('Cơm tấm là một trong những món ăn đặc trưng của người Sài Gòn!')">
+                Tìm hiểu
+            </button>
+        </div>
+
+        <div class="food">
+            <img src="banhmi.jpg"
+            alt="Bánh mì">
+            <h3>Bánh mì Sài Gòn</h3>
+            <p>Vỏ bánh giòn rụm, nhân thịt,
+            pate và rau thơm hấp dẫn.</p>
+            <button onclick="showInfo('Bánh mì Sài Gòn nổi tiếng với nhiều loại nhân thơm ngon!')">
+                Tìm hiểu
+            </button>
+        </div>
+
+        <div class="food">
+            <img src="hutieunamvang.jpg"
+            alt="Hủ tiếu">
+            <h3>Hủ tiếu Nam Vang</h3>
+            <p>Nước dùng đậm đà, kết hợp
+            cùng tôm, thịt và trứng cút.</p>
+            <button onclick="showInfo('Hủ tiếu Nam Vang là món ăn rất được yêu thích tại TP.HCM!')">
+                Tìm hiểu
+            </button>
+        </div>
+
+        <div class="food">
+            <img src="banh xeo.jpg"
+            alt="Bánh xèo">
+            <h3>Bánh xèo</h3>
+            <p>Lớp vỏ vàng giòn, nhân tôm
+            thịt và ăn kèm rau sống.</p>
+            <button onclick="showInfo('Bánh xèo hấp dẫn với lớp vỏ vàng giòn và nước chấm thơm ngon!')">
+                Tìm hiểu
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="about">
+    <h2>❤️ Giới thiệu về ẩm thực TP.HCM</h2>
+    <p style="text-align:center; line-height:1.8;">
+        Ẩm thực TP.HCM là sự kết hợp hài hòa giữa
+        truyền thống và hiện đại. Mỗi món ăn đều
+        mang một hương vị riêng, thể hiện nét văn hóa
+        đặc sắc và sự thân thiện của con người Sài Gòn.
+        Đây cũng là niềm tự hào của người dân thành phố.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 - Website giới thiệu ẩm thực TP.HCM</p>
+    <p>Thực hiện bởi: Học sinh</p>
+</footer>
+
+<script>
+function showInfo(message) {
+    alert(message);
+}
+</script>
+
+</body>
+</html>
